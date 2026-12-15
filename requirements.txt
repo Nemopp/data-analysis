@@ -1,0 +1,9 @@
+Faker
+numpy
+pandas
+beautifulsoup4
+requests
+scipy
+matplotlib
+plotly
+seaborn
